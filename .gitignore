@@ -2,6 +2,9 @@
 
 # dependencies
 /node_modules
+/.claude
+/scripts
+
 /.pnp
 .pnp.*
 .yarn/*
@@ -9,6 +12,7 @@
 !.yarn/plugins
 !.yarn/releases
 !.yarn/versions
+
 
 # testing
 /coverage
@@ -39,3 +43,4 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
